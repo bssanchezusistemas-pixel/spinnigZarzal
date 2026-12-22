@@ -1,4 +1,5 @@
 *.mp4
+!public/panther_hero.mp4
 *.py
 *.md
 .git
